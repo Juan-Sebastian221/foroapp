@@ -1,0 +1,6 @@
+com\foro\foroapp\controller\TopicoController.class
+com\foro\foroapp\repository\TopicoRepository.class
+com\foro\foroapp\ForoappApplication.class
+com\foro\foroapp\model\StatusTopico.class
+com\foro\foroapp\dto\DatosRegistroTopico.class
+com\foro\foroapp\model\Topico.class
